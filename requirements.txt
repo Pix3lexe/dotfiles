@@ -25,13 +25,13 @@ xdg-desktop-portal-hyprland
 imagemagick
 parallel
 eza
+matugen
 
 
 # AUR dependencies
 hyprquickframe-git
 catppuccin-gtk-theme-mocha
 eww
-matugen-bin
 
 # Misc
 wl-clipboard
