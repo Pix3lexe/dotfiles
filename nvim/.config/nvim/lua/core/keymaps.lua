@@ -6,6 +6,15 @@ vim.keymap.set('n', '<leader>q', vim.diagnostic.setloclist, { desc = 'Open diagn
 
 -- Exit terminal mode
 vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Exit terminal mode' })
+require('vim._core.ui2').enable()
+
+-- Multicursors
+vim.keymap.set(
+  'n',
+  '<leader>dc',
+  '<Cmd>nohlsearch|diffupdate|call nvim_buf_clear_namespace(0, nvim_create_namespace("nvim.multicursor"), 0, -1)|normal! <C-L><CR>',
+  { desc = '[D]elete [C]ursors' }
+)
 
 -- Restart nvim
 vim.keymap.set('n', '<leader>rr', function()
